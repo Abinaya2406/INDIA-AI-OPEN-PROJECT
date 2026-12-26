@@ -1,3 +1,12 @@
+## 🚀 Live Demo
+
+**Live Website:** https://india-ai-open-project-3etjt3jz0-abinaya2406.vercel.app/
+
+**Frontend:** Vercel
+
+**Backend API:** https://india-ai-open-project-jq96.onrender.com
+
+**Backend Health Check:** https://india-ai-open-project-jq96.onrender.com/health
 # Twiggy Genie: Order Food from Any AI Assistant, Over MCP
 
 **India AI Open Round 2 Project**
