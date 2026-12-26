@@ -9,10 +9,9 @@ build/
 out/
 *.tsbuildinfo
 
-# Environment files
+# Environment files and secrets
 .env
-.env.local
-.env.*.local
+.env.*
 !.env.example
 
 # Logs
@@ -38,6 +37,8 @@ temp/
 data/*
 !data/README.md
 !data/.gitkeep
+!data/twiggy_genie_v1/
+!data/twiggy_genie_v1/*.json
 
 # SQLite local database files
 storage/
