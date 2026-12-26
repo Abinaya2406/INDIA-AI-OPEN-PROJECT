@@ -104,3 +104,23 @@ npm run test --workspace=frontend
 - [ ] **Admin Dashboard UI:** Role-gated admin REST endpoints exist (`POST`/`PATCH`/`DELETE` catalog, `PATCH /orders/:orderId/status`), but a dedicated web Admin Dashboard page is not built in `frontend/`.
 - [ ] **Live Gemini API Verification:** Adapter & schema sanitization are unit-tested; live Gemini API generation requires you to supply a real `LLM_API_KEY` in `.env`.
 - [ ] **Public Cloud Deployment:** Not yet deployed; see [DEPLOYMENT.md](DEPLOYMENT.md).
+
+## 🚀 Deployment
+
+**Backend:** https://india-ai-open-project-jq96.onrender.com
+
+**Health Check:** https://india-ai-open-project-jq96.onrender.com/health
+
+**Hosting:** Render (Free Tier)
+
+**Environment:** Production
+
+**Database:** SQLite
+
+**Status:** Backend successfully deployed and health check verified.
+
+### Deployment Configuration
+- Node.js
+- Express.js
+- SQLite
+- JWT Authentication
